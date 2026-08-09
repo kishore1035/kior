@@ -37,8 +37,10 @@ export function ConnectSection() {
           <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '4rem' }}>
             <div className="connect-card">
               <div className="connect-card-label">Management / Contact</div>
-              <div className="connect-card-email">{siteConfig.email}</div>
-              <div className="connect-card-note">Official contact placeholder for booking &amp; management</div>
+              <a href={`mailto:${siteConfig.email}`} className="connect-card-email" style={{ color: 'inherit', textDecoration: 'none' }}>
+                {siteConfig.email}
+              </a>
+              <div className="connect-card-note">Official contact for bookings, press &amp; management</div>
             </div>
           </div>
 

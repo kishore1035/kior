@@ -52,6 +52,16 @@ export function Music() {
                     >
                       Listen on Spotify
                     </a>
+                    {rel.appleMusic && (
+                      <a
+                        href={rel.appleMusic}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn-secondary"
+                      >
+                        Apple Music
+                      </a>
+                    )}
                   </div>
                   <p className="t-label" style={{ marginBottom: '0.5rem' }}>Tracks</p>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '0.3rem' }}>

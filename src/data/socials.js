@@ -5,13 +5,14 @@ export const socials = [
     label: "Listen on Spotify"
   },
   {
-    name: "YouTube",
-    url: "https://youtube.com",
-    label: "Watch on YouTube"
+    name: "Apple Music",
+    url: "https://music.apple.com/gb/artist/kior/6787850617",
+    label: "Listen on Apple Music"
   },
   {
     name: "Instagram",
-    url: "https://instagram.com",
+    url: "https://instagram.com/kiormusic",
     label: "Follow on Instagram"
   }
 ];
+

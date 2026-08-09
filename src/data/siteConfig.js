@@ -6,8 +6,11 @@ export const siteConfig = {
   heroSubtitle: "one artist • one android phone • one laptop • songs to make",
   setupStatement: "One Android Phone. One Laptop. The desire to keep making music.",
   spotifyUrl: "https://open.spotify.com/artist/4Zc0UqYZV7uLrLhomZmjYl",
-  email: "hello@example.com", // Placeholder until provided
+  appleMusicUrl: "https://music.apple.com/gb/artist/kior/6787850617",
+  instagramUrl: "https://instagram.com/kiormusic",
+  email: "kiormusico@gmail.com",
   heroImage: "/images/artist/hero.jpg",
   release1Cover: "/images/releases/the-things-we-dont-say.jpg",
   release2Cover: "/images/releases/say-it-anyway.jpg"
 };
+
