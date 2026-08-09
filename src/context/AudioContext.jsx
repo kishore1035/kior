@@ -12,6 +12,12 @@ export function AudioProvider({ children }) {
 
   const audioRef = useRef(new Audio());
 
+  const currentTrackRef = useRef(currentTrack);
+
+  useEffect(() => {
+    currentTrackRef.current = currentTrack;
+  }, [currentTrack]);
+
   /* Wire up audio element listeners once */
   useEffect(() => {
     const audio = audioRef.current;
@@ -19,7 +25,18 @@ export function AudioProvider({ children }) {
 
     const onTimeUpdate  = () => setCurrentTime(audio.currentTime);
     const onDuration    = () => setDuration(audio.duration || 0);
-    const onEnded       = () => next();
+    const onEnded       = () => {
+      const cur = currentTrackRef.current;
+      const idx = tracks.findIndex(t => t.id === cur?.id);
+      const nextIdx = (idx + 1) % tracks.length;
+      const nextTrack = tracks[nextIdx];
+      setCurrentTrack(nextTrack);
+      setCurrentTime(0);
+      setDuration(0);
+      audio.src = nextTrack.audio;
+      audio.load();
+      audio.play().catch(() => {});
+    };
     const onPlay        = () => setIsPlaying(true);
     const onPause       = () => setIsPlaying(false);
 
