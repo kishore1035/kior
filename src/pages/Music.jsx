@@ -43,26 +43,30 @@ export function Music() {
                   <span className="pill">{rel.status}</span>
                   <h2 className="release-title">{rel.title}</h2>
                   <p className="release-desc">{rel.description}</p>
-                  <div className="release-ctas">
-                    <a
-                      href={rel.spotify}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn-primary"
-                    >
-                      Listen on Spotify
-                    </a>
-                    {rel.appleMusic && (
-                      <a
-                        href={rel.appleMusic}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="btn-secondary"
-                      >
-                        Apple Music
-                      </a>
-                    )}
-                  </div>
+                  {(rel.spotify || rel.appleMusic) && (
+                    <div className="release-ctas">
+                      {rel.spotify && (
+                        <a
+                          href={rel.spotify}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="btn-primary"
+                        >
+                          Listen on Spotify
+                        </a>
+                      )}
+                      {rel.appleMusic && (
+                        <a
+                          href={rel.appleMusic}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="btn-secondary"
+                        >
+                          Apple Music
+                        </a>
+                      )}
+                    </div>
+                  )}
                   <p className="t-label" style={{ marginBottom: '0.5rem' }}>Tracks</p>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '0.3rem' }}>
                     {rel.tracks.map((t, ti) => (

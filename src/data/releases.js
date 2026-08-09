@@ -23,9 +23,10 @@ export const releases = [
     title: "Say It Anyway",
     type: "EP",
     status: "COMING SOON",
+    isReleased: false,
     artwork: "/images/releases/say-it-anyway.jpg",
-    spotify: "https://open.spotify.com/artist/4Zc0UqYZV7uLrLhomZmjYl",
-    appleMusic: "https://music.apple.com/gb/artist/kior/6787850617",
+    spotify: null,
+    appleMusic: null,
     description: "Breaking the silence. Moving past the fear of vulnerability into the warm rush of saying what you actually feel.",
     tracks: [
       "Tracklist to be updated"
