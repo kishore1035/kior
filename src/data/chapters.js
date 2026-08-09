@@ -15,8 +15,8 @@ export const chapters = [
     title: "SAY IT ANYWAY",
     subtitle: "Chapter II — Expression & Romance",
     status: "COMING SOON",
-    isReleased: false,
-    artwork: null,
+    isReleased: true,
+    artwork: "/images/releases/say-it-anyway.jpg",
     accentColor: "#536DFE",
     theme: ["expression", "romance", "hope", "finally speaking"],
     description: "Breaking the silence. Moving past the fear of vulnerability into the warm rush of saying what you actually feel."
