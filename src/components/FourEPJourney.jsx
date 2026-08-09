@@ -187,7 +187,7 @@ export function FourEPJourney() {
               transition={{ duration: 0.5, delay: i * 0.08 }}
             >
               {/* Art Panel */}
-              {ch.isReleased && ch.artwork ? (
+              {ch.artwork ? (
                 <div className="chapter-art" style={{ position: 'relative' }}>
                   <img src={ch.artwork} alt={ch.title} />
                   <span className="chapter-art-badge">

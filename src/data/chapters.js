@@ -15,7 +15,7 @@ export const chapters = [
     title: "SAY IT ANYWAY",
     subtitle: "Chapter II — Expression & Romance",
     status: "COMING SOON",
-    isReleased: true,
+    isReleased: false,
     artwork: "/images/releases/say-it-anyway.jpg",
     accentColor: "#536DFE",
     theme: ["expression", "romance", "hope", "finally speaking"],
